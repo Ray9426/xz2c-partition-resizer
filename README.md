@@ -19,7 +19,7 @@
 
 ## 快速开始
 
-**方式 A（推荐，免安装）**：下载 Releases 里的 `XZ2C分区扩容工具_v5.exe`，双击，按对话框一步步走。
+**方式 A（推荐，免安装）**：下载 Releases 里的 `XZ2C-partition-resizer_v5.exe`（7.16 MB，单文件），双击，按对话框一步步走。
 PyInstaller 单文件打包，Windows Defender 可能误报，加信任即可。
 
 **方式 B（源码，功能完全等价）**：装了 Python 3.8+ 后
